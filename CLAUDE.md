@@ -68,7 +68,9 @@ input, send real X events (XTEST via
 window shortcuts and focus, so its results are misleading here.
 `processing/` has `tissue.py` (`detect_foreground`, five methods, +
 `foreground_bbox`; used by `src/tools/wsi_import.py --crop=detect`) and
-`stain.py` (only `rgb2he` so far); the rest is still to be ported. See @docs/architecture.md for
+`stain.py` (`rgb2he`; Macenko and Reinhard normalisation rewritten from the papers, with stain
+statistics estimated separately from their application so they can be pooled per slide or dataset;
+Vahadane not ported, it needs spams); the rest is still to be ported. See @docs/architecture.md for
 the legacy-module -> target mapping and what changes on the way.
 
 ## Hard constraints (do not relitigate without asking)
