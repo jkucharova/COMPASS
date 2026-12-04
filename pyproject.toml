@@ -31,6 +31,7 @@ connector = [
     "h5py>=3.15.1,<4.0.0",
     "hdf5plugin>=6.0.0,<7.0.0",
     "tifffile>=2025.5.10",  # zarr v3 support in aszarr() (ometiff2zarr)
+    "imagecodecs>=2026.11.11",
 ]
 # Domain algorithms (compass.processing).
 processing = [
